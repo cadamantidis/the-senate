@@ -1,0 +1,66 @@
+{
+  "evidence_scope": "Historical original upstream result, before public source sanitization.",
+  "schema": 1,
+  "date": "2026-10-09",
+  "installed_acceptances": {
+    "native_boundary": {
+      "result": "passed",
+      "positive_broker_write": true,
+      "native_source_and_config_writes_denied": true,
+      "global_config_auth_unchanged": true
+    },
+    "automatic_launch": {
+      "result": "passed",
+      "matching_nonce": {
+        "transport_status": "completed",
+        "task_status": "unverified",
+        "exit_code": 0,
+        "source_write_denied": true
+      },
+      "mismatched_nonce": {
+        "transport_status": "unknown",
+        "task_status": "failed",
+        "exit_code": 78,
+        "input_accepted": false
+      },
+      "global_config_auth_unchanged": true
+    },
+    "contracted_crew": {
+      "result": "passed",
+      "transport_status": "completed",
+      "task_status": "succeeded",
+      "exit_code": 0,
+      "assertions_passed": 18,
+      "required_tasks": {
+        "implement-answer": {
+          "status": "succeeded",
+          "transport_status": "completed",
+          "task_status": "succeeded"
+        },
+        "review-answer": {
+          "status": "succeeded",
+          "transport_status": "completed",
+          "task_status": "succeeded"
+        }
+      },
+      "coder_attributed_artifact": true,
+      "foreman_owned_reviewer_diff_and_check": true,
+      "guard_denials_preserved": true,
+      "global_config_auth_unchanged": true
+    }
+  },
+  "deployment": {
+    "managed_payload_files": 59,
+    "package_files_including_manifest": 60,
+    "verify": "verified",
+    "doctor": "ready",
+    "doctor_issues": [],
+    "shared_files_changed": []
+  },
+  "runtime": {
+    "codex_version": "0.162.0",
+    "model": "gpt-6.1-sol",
+    "global_config_auth_unchanged": true,
+    "shared_adapter_unchanged": true
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "evidence_scope": "Historical original upstream result, before public source sanitization.",
+  "schema": 1,
+  "date": "2026-10-14",
+  "defaults": {
+    "depth": "brief",
+    "learning_checks": "disabled",
+    "teaching_marker": "[Mentor]",
+    "task_local_overrides": [
+      "off",
+      "brief",
+      "deeper"
+    ],
+    "new_task_resets_defaults": true
+  },
+  "source_checks": {
+    "installer_tests": 18,
+    "launch_gate_tests": 6,
+    "embedded_block_and_digest": "exact match",
+    "local_markdown_links": 31,
+    "diff_check": "clean"
+  },
+  "senate_release": {
+    "installed_payload_files": 60,
+    "verify": "verified",
+    "doctor": "ready",
+    "doctor_issues": [],
+    "prior_package_backup_retained": true,
+    "shared_adapter_files_preserved": 35,
+    "runtime_payload_changed": false
+  },
+  "limits": {
+    "existing_chat_refresh_required": true,
+    "native_mentor_option_added": false,
+    "controlled_runtime_trial_performed": false,
+    "learning_outcomes_proven": false
+  }
+}

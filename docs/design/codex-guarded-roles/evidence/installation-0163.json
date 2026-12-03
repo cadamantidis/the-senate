@@ -1,0 +1,60 @@
+{
+  "evidence_scope": "Historical original upstream result, before public source sanitization.",
+  "schema": 1,
+  "date": "2026-10-20",
+  "codex_version": "0.163.0",
+  "orca_version": "1.4.232",
+  "model": "gpt-6.1-sol",
+  "source_validation": {
+    "senate_suites": [
+      45,
+      6,
+      1,
+      18
+    ],
+    "senate_total": 70,
+    "adapter_focused_tests": 18,
+    "adapter_full_gate_suites": 37,
+    "all_passed": true
+  },
+  "deployment": {
+    "managed_payload_files": 62,
+    "package_files_including_manifest": 63,
+    "plan_changes": {
+      "changed": [
+        ".senate-manifest.json",
+        "SKILL.md",
+        "references/deployment.md",
+        "references/guarded-acceptance.md",
+        "references/guarded-runtime.md",
+        "scripts/guarded_runtime.py",
+        "scripts/senate-codex-launch.sh",
+        "scripts/senate_install.py"
+      ],
+      "new": [
+        "references/evidence/upgrade-0163.json",
+        "references/upgrade-0163.md"
+      ],
+      "removed": []
+    },
+    "exact_backup_and_installed_hashes_modes_match_plan": true,
+    "verify": "verified",
+    "doctor": "ready",
+    "doctor_issues": [],
+    "shared_files_changed": [],
+    "mentor_bytes_preserved": true
+  },
+  "installed_runtime": {
+    "native_boundary": "passed",
+    "automatic_launch": "passed",
+    "contracted_crew": "passed",
+    "crew_assertions": 18
+  },
+  "adapter": {
+    "managed_files_verified": 33,
+    "artifact_write_observed": true,
+    "source_write_denied": true,
+    "transport_status": "completed",
+    "task_status": "unverified"
+  }
+}

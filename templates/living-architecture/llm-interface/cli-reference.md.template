@@ -1,0 +1,91 @@
+# CLI Reference
+
+<!-- Template Version: 1.0 -->
+<!-- Machine-readable reference for AI assistants -->
+<!-- Last Updated: YYYY-MM-DD -->
+<!-- DO NOT update template version when editing content - version tracks template structure only -->
+
+## Command Syntax
+
+```bash
+<tool-name> [OPERATION] [FLAGS]
+```
+
+## Operations
+
+### --operation-name
+
+**Description**: Brief description of what this operation does
+
+**Scope**: What level this operates at (global, environment, instance, etc.)
+
+**Restrictions**: Any limitations or prerequisites
+
+**Example**:
+```bash
+tool-name --operation-name --required-flag value
+```
+
+---
+
+## Flags
+
+### --flag-name
+
+**Type**: string | boolean | integer
+
+**Default**: `default-value` (if applicable)
+
+**Scope**: Which operations use this flag
+
+**Valid Values**: Enumeration or constraints
+
+**Description**: What this flag controls
+
+**Example**:
+```bash
+tool-name --some-operation --flag-name "example-value"
+```
+
+---
+
+## Examples
+
+### Common Use Case 1
+
+```bash
+# Description of what this achieves
+tool-name --operation --flag1 value1 --flag2 value2
+```
+
+### Common Use Case 2
+
+```bash
+# Another typical workflow
+tool-name --another-operation --different-flag
+```
+
+---
+
+## Error Messages
+
+### "Validation error: X"
+
+**Cause**: What triggers this error
+
+**Solution**: How to fix it
+
+**Example**:
+```bash
+# Wrong
+tool-name --bad-input
+
+# Correct
+tool-name --correct-input
+```
+
+---
+
+**Purpose**: Eliminate repeated discovery of CLI arguments. AI assistants pre-load this instead of searching code.
+
+**Update Trigger**: Any CLI change (new flag, operation, validation rule)

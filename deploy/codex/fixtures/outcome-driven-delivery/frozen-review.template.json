@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "manifest_id": "fixture-snapshot",
+  "goal_id": "fixture-goal",
+  "project_root": "/SYNTHETIC/project",
+  "source_revision": "synthetic-revision-1",
+  "authorization": {
+    "reference": "/SYNTHETIC/private/authorization.txt",
+    "provenance_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "artifacts": [
+    {
+      "path": "answer.py",
+      "before": {
+        "state": "absent"
+      },
+      "after": {
+        "state": "present",
+        "text": "",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "provenance": {
+        "reference": "/SYNTHETIC/private/capture.json",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    }
+  ]
+}

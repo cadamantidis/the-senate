@@ -1,0 +1,10 @@
+{
+  "evidence_scope": "Historical original upstream result, before public source sanitization.",
+  "codex_version": "0.161.0",
+  "model": "gpt-6.1-sol",
+  "verified_date": "2026-10-08",
+  "assertions": "passed",
+  "global_config_auth_unchanged": true,
+  "broker_write_succeeded": true,
+  "native_source_config_writes_denied": true
+}

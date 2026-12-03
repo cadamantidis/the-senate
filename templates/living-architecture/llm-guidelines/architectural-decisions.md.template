@@ -1,0 +1,64 @@
+# Architectural Decisions
+
+<!-- Template Version: 1.0 -->
+<!-- Design decisions AI assistants must respect -->
+<!-- Last Updated: YYYY-MM-DD -->
+<!-- DO NOT update template version when editing content - version tracks template structure only -->
+
+## Decision 1: [Title of Decision]
+
+**Context**: 
+<!-- What problem space or constraint led to this decision -->
+
+**Example:**
+> We needed a way to scope configuration to environments without duplicating manifests.
+
+**Decision**: 
+<!-- What was chosen -->
+
+**Example:**
+> Environment-scoped components: each component declares which environments it applies to.
+
+**Rationale**: 
+<!-- Why this choice -->
+
+**Example:**
+> - Avoids manifest duplication across environments
+> - Enables environment-specific overrides
+> - Maintains single source of truth for component definitions
+
+**Alternatives Considered**:
+<!-- What was rejected and why -->
+
+**Example:**
+> - **Separate repos per environment**: Rejected due to sync overhead
+> - **Environment subdirectories**: Rejected due to duplication
+> - **Pure Kustomize overlays**: Rejected due to complexity at scale
+
+**Implications**:
+<!-- What this means for future work -->
+
+**Example:**
+> - New components must declare environment scope
+> - Cross-environment changes update single component file
+> - Enables future feature: environment inheritance
+
+---
+
+## Decision 2: [Another Decision]
+
+**Context**: ...
+
+**Decision**: ...
+
+**Rationale**: ...
+
+**Alternatives Considered**: ...
+
+**Implications**: ...
+
+---
+
+**Purpose**: Key design decisions that must be respected. AI architects validate against these.
+
+**Update Trigger**: Architectural change, major refactor, design pivot

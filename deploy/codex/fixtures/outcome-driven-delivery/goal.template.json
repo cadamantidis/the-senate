@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "goal_id": "fixture-goal",
+  "project_root": "/SYNTHETIC/project",
+  "authorization": {
+    "reference": "/SYNTHETIC/private/authorization.txt",
+    "provenance_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "acceptance": {
+    "reference": "/SYNTHETIC/private/acceptance.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "started_at": "2030-01-01T00:00:00Z",
+  "deadline_at": "2030-01-01T00:10:00Z",
+  "attempt_ceiling": 3,
+  "policy_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "last_admitted_at": null,
+  "attempts": []
+}

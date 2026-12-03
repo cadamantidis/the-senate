@@ -1,0 +1,63 @@
+{
+  "evidence_scope": "Historical original upstream result, before public source sanitization.",
+  "schema": 1,
+  "scope": "source and synthetic checks only; no candidate installation or live qualification",
+  "checks": [
+    {
+      "command": "python3 -B deploy/codex/test-outcome-driven-delivery.py",
+      "exit_code": 0,
+      "cases": 17
+    },
+    {
+      "command": "python3 -B deploy/codex/test-guarded-runtime.py",
+      "exit_code": 0,
+      "cases": 45
+    },
+    {
+      "command": "python3 -B deploy/codex/test-install.py",
+      "exit_code": 0,
+      "cases": 18
+    },
+    {
+      "command": "python3 -B deploy/codex/test-runtime-qualification.py",
+      "exit_code": 0,
+      "cases": 11
+    },
+    {
+      "command": "python3 -B deploy/codex/test-launch-gate.py",
+      "exit_code": 0,
+      "cases": 6
+    },
+    {
+      "command": "python3 -B deploy/codex/test-socrates.py",
+      "exit_code": 0,
+      "cases": 5
+    },
+    {
+      "command": "bash deploy/claude/test-hooks.sh",
+      "exit_code": 0,
+      "cases": 254
+    },
+    {
+      "command": "bash deploy/claude/test-launcher.sh",
+      "exit_code": 0,
+      "cases": 196
+    },
+    {
+      "command": "bash deploy/claude/test-arm.sh",
+      "exit_code": 0,
+      "cases": 94
+    },
+    {
+      "command": "bash deploy/claude/test-doctor.sh",
+      "exit_code": 0,
+      "cases": 113
+    }
+  ],
+  "usage": {
+    "coverage": "unknown",
+    "input_tokens": null,
+    "output_tokens": null,
+    "total_tokens": null
+  }
+}

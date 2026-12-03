@@ -1,0 +1,92 @@
+{
+  "env": {
+    "CLAUDE_BASH_MAINTAIN_PROJECT_WORKING_DIR": "1"
+  },
+  "allowedMcpServers": [
+    { "serverUrl": "https://mcp.notion.com/*" }
+  ],
+  "permissions": {
+    "disableAutoMode": "disable",
+    "deny": [
+      "Edit(~/.claude/**)",
+      "Edit(//usr/local/libexec/senate/**)",
+      "Edit(//Library/Application Support/ClaudeCode/**)",
+      "Edit(**/.claude/**)",
+      "Edit(~/Library/Application Support/orca/**)",
+      "Read(~/Library/Application Support/orca/**)",
+      "Edit(~/Library/LaunchAgents/**)",
+      "Edit(~/.local/state/senate/**)"
+    ]
+  },
+  "sandbox": {
+    "enabled": true,
+    "failIfUnavailable": true,
+    "allowUnsandboxedCommands": false,
+    "enableWeakerNetworkIsolation": true,
+    "excludedCommands": [
+      "orca status *",
+      "orca skills get *",
+      "orca orchestration run-create *",
+      "orca orchestration run-use *",
+      "orca orchestration run-current *",
+      "orca orchestration run-list *",
+      "orca orchestration run-show *",
+      "orca orchestration task-create *",
+      "orca orchestration task-list *",
+      "orca orchestration send *",
+      "orca orchestration check *",
+      "orca orchestration reply *",
+      "orca orchestration inbox *",
+      "orca orchestration ask *",
+      "orca orchestration worker-show *",
+      "orca orchestration worker-read *",
+      "orca orchestration worker-release *",
+      "orca orchestration worker-retain *",
+      "orca orchestration worker-list *",
+      "orca orchestration worker-stop *",
+      "orca orchestration dispatch-show *",
+      "orca orchestration request-show *",
+      "orca orchestration gate-create *",
+      "orca orchestration gate-resolve *",
+      "orca orchestration gate-list *",
+      "orca worktree list *",
+      "orca worktree show *",
+      "orca worktree current *",
+      "orca worktree ps *",
+      "orca worktree set *",
+      "orca terminal list *",
+      "orca terminal read *",
+      "orca terminal wait *",
+      "/usr/local/libexec/senate/senate-launch.sh *"
+    ],
+    "network": {
+      "allowedDomains": ["github.com", "api.github.com", "*.github.com"]
+    },
+    "credentials": {
+      "files": [
+        { "path": "~/Library/Application Support/orca", "mode": "deny" },
+        { "path": "~/.orca", "mode": "deny" }
+      ],
+      "envVars": [
+        { "name": "ORCA_AGENT_HOOK_ENDPOINT", "mode": "deny" },
+        { "name": "ORCA_AGENT_HOOK_ENV", "mode": "deny" },
+        { "name": "ORCA_AGENT_HOOK_PORT", "mode": "deny" },
+        { "name": "ORCA_AGENT_HOOK_TOKEN", "mode": "deny" },
+        { "name": "ORCA_AGENT_HOOK_TRANSPORT", "mode": "deny" },
+        { "name": "ORCA_AGENT_HOOK_VERSION", "mode": "deny" },
+        { "name": "ORCA_APP_VERSION", "mode": "deny" },
+        { "name": "ORCA_CODEX_HOME", "mode": "deny" },
+        { "name": "ORCA_CODEX_LAUNCH_PREFLIGHT", "mode": "deny" },
+        { "name": "ORCA_OMP_FRESH_CONFIG", "mode": "deny" },
+        { "name": "ORCA_OMP_STATUS_EXTENSION", "mode": "deny" },
+        { "name": "ORCA_OPENCODE_AGENT", "mode": "deny" },
+        { "name": "ORCA_PANE_KEY", "mode": "deny" },
+        { "name": "ORCA_TAB_ID", "mode": "deny" },
+        { "name": "ORCA_TERMINAL_HANDLE", "mode": "deny" },
+        { "name": "ORCA_USER_DATA_PATH", "mode": "deny" },
+        { "name": "ORCA_WORKSPACE_ID", "mode": "deny" },
+        { "name": "ORCA_WORKTREE_ID", "mode": "deny" }
+      ]
+    }
+  }
+}

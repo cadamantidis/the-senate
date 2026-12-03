@@ -1,0 +1,26 @@
+{
+  "schema": 2,
+  "tasks": {
+    "review-existing": {
+      "role": "code-reviewer",
+      "owner_role": "foreman",
+      "objective": "Review the operator-pinned synthetic artifact",
+      "artifacts": [],
+      "checks": [
+        "fixture"
+      ],
+      "diffs": [
+        "answer.py"
+      ],
+      "depends_on": [],
+      "input": {
+        "kind": "frozen_review",
+        "manifest_id": "fixture-snapshot",
+        "manifest_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    }
+  },
+  "required_tasks": [
+    "review-existing"
+  ]
+}

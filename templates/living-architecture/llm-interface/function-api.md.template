@@ -1,0 +1,87 @@
+# Function API Reference
+
+<!-- Template Version: 1.0 -->
+<!-- Machine-readable API contracts for AI assistants -->
+<!-- Last Updated: YYYY-MM-DD -->
+<!-- DO NOT update template version when editing content - version tracks template structure only -->
+
+## Public APIs
+
+### function_name
+
+**Purpose**: What this function does
+
+**Signature**:
+```bash
+function_name() {
+  local param1="$1"
+  local param2="${2:-default}"
+  # ...
+}
+```
+
+**Inputs**:
+- `$1` (param1): Description, type, constraints
+- `$2` (param2): Description, type, optional with default
+
+**Outputs**:
+- **stdout**: What gets printed to stdout
+- **Return code**: 0 on success, non-zero on failure
+- **Side effects**: File modifications, global state changes
+
+**Validation**:
+- Assumes param1 is validated upstream
+- Checks param2 against valid values list
+- Fails if precondition X not met
+
+**Example**:
+```bash
+function_name "value1" "value2"
+echo $?  # 0 if successful
+```
+
+---
+
+## Internal APIs
+
+<!-- Document internal functions if called by multiple public functions -->
+
+### internal_helper
+
+**Purpose**: Shared logic for X and Y operations
+
+**Signature**:
+```bash
+internal_helper() {
+  local input="$1"
+  # ...
+}
+```
+
+**Used By**: function_name, other_function
+
+**Inputs**: ...
+
+**Outputs**: ...
+
+---
+
+## Call Flow
+
+<!-- Diagram or description of function orchestration -->
+
+**Example:**
+```text
+CLI entrypoint
+  └─> parse_arguments()
+       └─> validate_inputs()
+            └─> execute_operation()
+                 ├─> internal_helper_1()
+                 └─> internal_helper_2()
+```
+
+---
+
+**Purpose**: API contracts for integration. AI assistants know signatures without reading code.
+
+**Update Trigger**: Any function signature change, new public function, modified contracts

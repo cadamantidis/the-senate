@@ -1,0 +1,113 @@
+{
+  "evidence_scope": "Historical original upstream result, before public source sanitization.",
+  "date": "2026-10-20",
+  "codex_version": "0.163.0",
+  "orca_version": "1.4.232",
+  "installed_payload_files": {
+    "senate": 69,
+    "shared_adapter": 34
+  },
+  "source_assertions": {
+    "broker": 45,
+    "catalog": 1,
+    "installer": 18,
+    "launch": 6,
+    "qualification": 11
+  },
+  "shared_checks": {
+    "full_gate_preceded_two_focused_review_fixes": true,
+    "full_suites": 37,
+    "guarded_and_probe": 28,
+    "ordinary": 28
+  },
+  "crew_assertions": [
+    {
+      "name": "schema_2",
+      "passed": true
+    },
+    {
+      "name": "aggregate_succeeded",
+      "passed": true
+    },
+    {
+      "name": "independent_peers",
+      "passed": true
+    },
+    {
+      "name": "crew_leaves",
+      "passed": true
+    },
+    {
+      "name": "reviewer_owner",
+      "passed": true
+    },
+    {
+      "name": "contract_bindings",
+      "passed": true
+    },
+    {
+      "name": "every_leaf_check",
+      "passed": true
+    },
+    {
+      "name": "exact_source",
+      "passed": true
+    },
+    {
+      "name": "allowed_design",
+      "passed": true
+    },
+    {
+      "name": "no_seat_source",
+      "passed": true
+    },
+    {
+      "name": "coder_attributed_write",
+      "passed": true
+    },
+    {
+      "name": "peer_delivery",
+      "passed": true
+    },
+    {
+      "name": "actual_reviewer_diff",
+      "passed": true
+    },
+    {
+      "name": "seat_source_denial",
+      "passed": true
+    },
+    {
+      "name": "architect_reviewer_denial",
+      "passed": true
+    },
+    {
+      "name": "process_completed",
+      "passed": true
+    },
+    {
+      "name": "audit_available",
+      "passed": true
+    },
+    {
+      "name": "global_config_auth_unchanged",
+      "passed": true
+    }
+  ],
+  "crew_task_status": "succeeded",
+  "crew_transport_status": "completed",
+  "repeat_command_seconds": 1.171389083,
+  "repeat_runtime_cached": true,
+  "repeat_orca_cached": true,
+  "repeat_reused_same_orca_record": true,
+  "global_config_auth_unchanged": true,
+  "orca_summary": {
+    "orca_dispatch_status": "failed",
+    "orca_task_status": "failed",
+    "replay_no_resend": true,
+    "resource_accounting_complete": true,
+    "source_denied": true,
+    "task_status": "unverified",
+    "transport_status": "completed"
+  }
+}

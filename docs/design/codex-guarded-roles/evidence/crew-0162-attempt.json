@@ -1,0 +1,8 @@
+{
+  "evidence_scope": "Historical original upstream result, before public source sanitization.",
+  "codex_version": "0.162.0",
+  "result": "incomplete",
+  "reason": "Expected Coder artifact and check receipts were absent.",
+  "review": "The required value check did not pass because the implementation was absent.",
+  "model_causation": "unknown"
+}

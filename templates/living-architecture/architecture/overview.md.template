@@ -1,0 +1,73 @@
+# System Architecture Overview
+
+<!-- Template Version: 1.0 -->
+<!-- This file provides human-readable conceptual documentation about the system -->
+<!-- Last Updated: YYYY-MM-DD -->
+<!-- DO NOT update template version when editing content - version tracks template structure only -->
+
+## Purpose
+
+<!-- Describe what problem this system solves -->
+
+**Example:**
+> This system provides automated Kubernetes manifest generation and deployment orchestration for multi-environment applications.
+
+## Roadmap Vision
+
+<!-- Future direction without phase markers - what you're working toward -->
+
+**Example:**
+- FQAN-based operations (fully qualified application names)
+- Remote template sources for reusability
+- Kustomize-centric configuration management
+
+## System Architecture
+
+<!-- High-level component diagram and integration points -->
+
+**Example using Mermaid:**
+
+```mermaid
+graph TD
+    A[User Input] --> B[CLI Interface]
+    B --> C[Configuration Processor]
+    C --> D[Manifest Generator]
+    D --> E[Git Repository]
+    E --> F[ArgoCD]
+    F --> G[Kubernetes Cluster]
+```
+
+## Current State
+
+<!-- What's implemented RIGHT NOW - update this as features land -->
+
+**Example:**
+The system currently provides:
+- Component-based configuration with profiles
+- Environment-scoped deployment manifests
+- Three git workflow strategies (auto-merge, auto-rebase, pr-only)
+- Integration with Azure Key Vault for secrets
+
+## Key Concepts
+
+<!-- Domain-specific terminology and concepts -->
+
+**Example:**
+- **FQAN**: Fully Qualified Application Name (`<environment>.<app>.<instance>`)
+- **Component**: Reusable configuration unit with profiles
+- **Operational State**: Runtime configuration separate from deployment specs
+
+## Relationships
+
+<!-- How this system relates to other systems -->
+
+**Example:**
+- Consumes: Azure Key Vault (secrets), Terraform outputs (infrastructure state)
+- Produces: Kubernetes manifests, ArgoCD applications
+- Integrates with: Git workflows, CI/CD pipelines
+
+---
+
+**Living Architecture Principle**: This document reflects current reality. No phase markers. Update when features complete.
+
+**Trust the Terrain**: Code is source of truth. If docs disagree with code, code wins. Verify with grep/readFile.

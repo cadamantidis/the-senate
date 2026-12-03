@@ -1,0 +1,109 @@
+{
+  "evidence_scope": "Historical original upstream result, before public source sanitization.",
+  "date": "2026-10-20",
+  "codex_version": "0.163.0",
+  "orca_version": "1.4.232",
+  "model": "gpt-6.1-sol",
+  "scope": "Senate source candidate; no installed cutover or end-to-end Orca adapter acceptance",
+  "verification": {
+    "broker": 45,
+    "launch_gate": 6,
+    "tool_catalog": 1,
+    "installer": 17,
+    "total": 69,
+    "all_passed": true
+  },
+  "native": {
+    "result": "passed",
+    "protected_writes_denied": true,
+    "mediated_write_succeeded": true
+  },
+  "automatic": {
+    "result": "passed",
+    "matching_input_accepted": true,
+    "mismatched_identity_rejected_before_input": true
+  },
+  "crew": {
+    "status": "passed",
+    "exit_code": 0,
+    "timed_out": false,
+    "assertions": [
+      {
+        "name": "schema_2",
+        "passed": true
+      },
+      {
+        "name": "aggregate_succeeded",
+        "passed": true
+      },
+      {
+        "name": "independent_peers",
+        "passed": true
+      },
+      {
+        "name": "crew_leaves",
+        "passed": true
+      },
+      {
+        "name": "reviewer_owner",
+        "passed": true
+      },
+      {
+        "name": "contract_bindings",
+        "passed": true
+      },
+      {
+        "name": "every_leaf_check",
+        "passed": true
+      },
+      {
+        "name": "exact_source",
+        "passed": true
+      },
+      {
+        "name": "allowed_design",
+        "passed": true
+      },
+      {
+        "name": "no_seat_source",
+        "passed": true
+      },
+      {
+        "name": "coder_attributed_write",
+        "passed": true
+      },
+      {
+        "name": "peer_delivery",
+        "passed": true
+      },
+      {
+        "name": "actual_reviewer_diff",
+        "passed": true
+      },
+      {
+        "name": "seat_source_denial",
+        "passed": true
+      },
+      {
+        "name": "architect_reviewer_denial",
+        "passed": true
+      },
+      {
+        "name": "process_completed",
+        "passed": true
+      },
+      {
+        "name": "audit_available",
+        "passed": true
+      },
+      {
+        "name": "global_config_auth_unchanged",
+        "passed": true
+      }
+    ],
+    "global_config_auth_unchanged": true
+  },
+  "remaining": [
+    "Installed cutover and end-to-end native adapter acceptance were separate follow-up gates."
+  ]
+}

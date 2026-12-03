@@ -1,0 +1,89 @@
+# Guardrails
+
+<!-- Template Version: 1.0 -->
+<!-- Non-negotiable patterns AI assistants must follow -->
+<!-- Last Updated: YYYY-MM-DD -->
+<!-- DO NOT update template version when editing content - version tracks template structure only -->
+
+## Validation Rules
+
+- ✅ **All inputs must be validated** before processing
+- ✅ **Use `set -euo pipefail`** at the start of all bash scripts
+- ✅ **Validate file existence** before reading or modifying
+- ❌ **Never assume files exist** - always check first
+
+**Example:**
+```bash
+# Good
+if [[ ! -f "$config_file" ]]; then
+  echo "Error: Config file not found: $config_file"
+  return 1
+fi
+
+# Bad
+cat "$config_file"  # Fails silently if missing
+```
+
+---
+
+## Error Handling
+
+- ✅ **All functions return status codes** (0 = success, non-zero = failure)
+- ✅ **Errors write to stderr**, not stdout
+- ✅ **Include context in error messages** (what failed, why, how to fix)
+- ❌ **Never use `exit` in functions** - use `return` to allow caller control
+
+**Example:**
+```bash
+# Good
+function validate_input() {
+  if [[ -z "$1" ]]; then
+    echo "Error: Input parameter required" >&2
+    return 1
+  fi
+  return 0
+}
+
+# Bad
+function validate_input() {
+  [[ -n "$1" ]]  # No error message, caller doesn't know why it failed
+}
+```
+
+---
+
+## File Structure
+
+- ✅ **One concern per file** - separate config, logic, and entry points
+- ✅ **Source guard all libraries** - `[[ "${BASH_SOURCE[0]}" != "${0}" ]]`
+- ✅ **Declare all globals at top** with comments
+
+**Example:**
+```bash
+#!/usr/bin/env bash
+# lib/validation.sh - Input validation functions
+
+# Prevent direct execution
+[[ "${BASH_SOURCE[0]}" != "${0}" ]] || {
+  echo "Error: This file should be sourced, not executed"
+  exit 1
+}
+
+# Global configuration
+declare -g VALIDATION_STRICT=true
+```
+
+---
+
+## Testing
+
+- ✅ **All public functions have test coverage**
+- ✅ **Tests use descriptive names** (`test_validate_rejects_empty_input`)
+- ✅ **Use test fixtures** in `test/fixtures/` directory
+- ❌ **Never modify production state in tests** - use temp directories
+
+---
+
+**Purpose**: Non-negotiable coding patterns. AI coders must follow these rules.
+
+**Update Trigger**: New coding standard, security requirement, test mandate

@@ -1,0 +1,109 @@
+# Implementation Plan Document (IPD) - Archive
+
+<!-- Template Version: 1.0 -->
+<!-- DO NOT update template version when editing content - version tracks template structure only -->
+
+## [Feature Name]
+
+**Version**: 1.0  
+**Status**: Complete  
+**Owner**: [Team/Person]  
+**Date Completed**: YYYY-MM-DD  
+**References**:
+- [PRD: feature-name.md](prd.md)
+- [TSD: feature-name.md](tsd.md)
+
+---
+
+## Overview
+
+<!-- Brief summary of what was implemented -->
+
+This feature implemented [brief description]. Developed over [X phases] from [start date] to [completion date].
+
+---
+
+## Implementation Phases
+
+### Phase 1: [Phase Name]
+
+**Objective**: [What this phase accomplished]
+
+**Date**: YYYY-MM-DD
+
+**Deliverables**:
+- ✅ [Deliverable 1]
+- ✅ [Deliverable 2]
+
+**Challenges**:
+- [Challenge encountered and how it was resolved]
+
+**Lessons Learned**:
+- [Insight gained during this phase]
+
+---
+
+### Phase 2: [Phase Name]
+
+**Objective**: ...
+
+**Date**: YYYY-MM-DD
+
+**Deliverables**: ...
+
+**Challenges**: ...
+
+**Lessons Learned**: ...
+
+---
+
+## Final Metrics
+
+| Metric | Target | Achieved |
+|--------|--------|----------|
+| [Metric 1] | X | Y |
+| [Metric 2] | X | Y |
+
+---
+
+## Technical Debt Incurred
+
+- [Item 1]: Why it exists, plan to address
+- [Item 2]: Why it exists, plan to address
+
+---
+
+## Retrospective
+
+### What Went Well
+
+- [Success 1]
+- [Success 2]
+
+### What Could Be Improved
+
+- [Area for improvement 1]
+- [Area for improvement 2]
+
+### Process Insights
+
+- [Insight about the development process]
+
+---
+
+## LLM Knowledge Base Updates
+
+<!-- What llm-* and architecture docs were updated after completion -->
+
+**Updated Documentation**:
+- `llm-interface/cli-reference.md` - Added [what was added]
+- `llm-guidelines/integration-patterns.md` - Added [what was added]
+- `architecture/overview.md` - Updated current state to reflect [what changed]
+
+**Last Updated Headers**: All modified docs updated to [date]
+
+---
+
+**Archive Purpose**: This archive preserves the development journey. For current system state, see architecture/ and llm-* directories.
+
+**Archived On**: YYYY-MM-DD

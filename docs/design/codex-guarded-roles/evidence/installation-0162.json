@@ -1,0 +1,9 @@
+{
+  "evidence_scope": "Historical original upstream result, before public source sanitization.",
+  "codex_version": "0.162.0",
+  "installed_payload_files": 59,
+  "verify": "verified",
+  "doctor": "ready",
+  "installed_automatic_launch": "passed",
+  "full_crew_at_this_checkpoint": "incomplete"
+}

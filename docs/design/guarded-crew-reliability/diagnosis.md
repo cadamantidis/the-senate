@@ -1,0 +1,7 @@
+# Guarded crew reliability diagnosis
+
+The early 0.162.0 crew fixture established policy denials, real role sessions and Foreman ownership of review. It failed the every-leaf-check assertion. Coder performed discovery without producing an implementation or check receipt. Reviewer ran a check against an absent implementation. An isolated check passed against the expected fixture, so the retained record localized the failure to missing execution and evidence, while the model’s reason for abstaining remained unknown.
+
+The dispatcher had treated a completed turn as adequate completion. A role-specific task envelope and explicit operator criteria make the expected root, artifact and checks visible. A deterministic evaluator keeps finished transport distinct from completeness. Required outputs and current checks must come from the expected bound roles. Every failed and incomplete attempt remains historically distinct.
+
+The next live contracted attempt exposed a second issue. The source Coder charter’s red/green workflow conflicted with a required acceptance check evaluated as final. The broker correctly retained the failed result after a later pass. The guarded adaptation was changed to ask Coder for final-artifact writes before registered acceptance checks. A separately admitted attempt then passed. See the [technical specification](tsd.md) and [implementation results](implementation-status.md).

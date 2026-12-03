@@ -1,0 +1,218 @@
+# Integration Patterns
+
+<!-- Template Version: 1.0 -->
+<!-- Step-by-step guides for adding features - AI assistants follow these -->
+<!-- Last Updated: YYYY-MM-DD -->
+<!-- DO NOT update template version when editing content - version tracks template structure only -->
+
+## Integration Points
+
+<!-- Where to hook in new functionality -->
+
+**Main Entry Points:**
+- `main.sh` - CLI argument parsing and routing
+- `lib/operations.sh` - Core operation implementations
+- `lib/validators.sh` - Input validation logic
+
+**Configuration:**
+- `config/defaults.sh` - System-wide defaults
+- `config/schemas/` - Validation schemas
+
+---
+
+## Common Patterns
+
+### Pattern 1: Read-Only Operations
+
+**When to use**: Operations that query state without modifying it
+
+**Steps:**
+
+1. Add operation to `main.sh` argument parser:
+```bash
+case "$operation" in
+  --your-operation)
+    your_operation "${@:2}"
+    ;;
+esac
+```
+
+2. Implement function in `lib/operations.sh`:
+```bash
+function your_operation() {
+  local param1="$1"
+  
+  # Validate inputs
+  validate_param1 "$param1" || return 1
+  
+  # Query state (no modifications)
+  local result=$(get_state "$param1")
+  
+  # Output to stdout
+  echo "$result"
+  return 0
+}
+```
+
+3. Add validation to `lib/validators.sh`:
+```bash
+function validate_param1() {
+  [[ -n "$1" ]] || {
+    echo "Error: param1 required" >&2
+    return 1
+  }
+  return 0
+}
+```
+
+---
+
+### Pattern 2: State-Modifying Operations
+
+**When to use**: Operations that create, update, or delete resources
+
+**Steps:**
+
+1. Add operation to `main.sh` (same as Pattern 1)
+
+2. Implement with transaction safety:
+```bash
+function your_modifying_operation() {
+  local param1="$1"
+  
+  # Validate inputs
+  validate_param1 "$param1" || return 1
+  
+  # Check preconditions
+  check_prerequisites || return 1
+  
+  # Perform operation with rollback on failure
+  local backup_file=$(mktemp)
+  cp "$target_file" "$backup_file"
+  
+  if ! modify_state "$param1"; then
+    mv "$backup_file" "$target_file"  # Rollback
+    return 1
+  fi
+  
+  rm "$backup_file"
+  return 0
+}
+```
+
+3. Add tests for rollback behavior
+
+---
+
+### Pattern 3: Multi-Step Workflows
+
+**When to use**: Operations requiring multiple coordinated actions
+
+**Example:**
+```bash
+function complex_workflow() {
+  # Step 1: Validate
+  validate_inputs "$@" || return 1
+  
+  # Step 2: Prepare
+  prepare_environment || {
+    cleanup_partial_work
+    return 1
+  }
+  
+  # Step 3: Execute
+  execute_main_action || {
+    rollback_preparation
+    cleanup_partial_work
+    return 1
+  }
+  
+  # Step 4: Finalize
+  finalize_changes || {
+    rollback_main_action
+    rollback_preparation
+    cleanup_partial_work
+    return 1
+  }
+  
+  return 0
+}
+```
+
+---
+
+## Testing Requirements
+
+### Unit Tests
+
+For each new function:
+```bash
+function test_your_operation_success_case() {
+  local result=$(your_operation "valid-input")
+  assert_equals "expected-output" "$result"
+}
+
+function test_your_operation_error_case() {
+  your_operation "invalid-input" 2>/dev/null
+  assert_equals 1 $?
+}
+```
+
+### Integration Tests
+
+For workflows:
+```bash
+function test_workflow_end_to_end() {
+  # Setup
+  create_test_environment
+  
+  # Execute
+  complex_workflow "test-input"
+  
+  # Verify
+  assert_state_equals "expected-state"
+  
+  # Cleanup
+  destroy_test_environment
+}
+```
+
+---
+
+## Impact Analysis
+
+Before implementing, assess:
+
+| Aspect | Questions |
+|--------|-----------|
+| **Scope** | Does this affect single operation or multiple? |
+| **State** | Does it modify files, database, external systems? |
+| **Dependencies** | What other functions/systems does it touch? |
+| **Testing** | Can it be unit tested in isolation? |
+| **Rollback** | Can changes be undone if something fails? |
+
+---
+
+## Examples from Past Features
+
+### Example: Adding Environment Validation
+
+**What**: Added `--validate-environment` operation
+
+**Integration Points**:
+- `main.sh` - Added argument parsing
+- `lib/validators.sh` - Implemented validation logic
+- `lib/operations.sh` - Created operation wrapper
+
+**Pattern Used**: Read-Only Operation (Pattern 1)
+
+**Tests Added**:
+- `test_validate_environment_success`
+- `test_validate_environment_missing_config`
+- `test_validate_environment_invalid_schema`
+
+---
+
+**Purpose**: Step-by-step integration guide. AI coders follow these patterns for consistency.
+
+**Update Trigger**: New feature reveals new pattern, integration point changes, pattern refinement

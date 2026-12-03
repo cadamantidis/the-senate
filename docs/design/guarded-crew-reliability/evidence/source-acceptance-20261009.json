@@ -1,0 +1,37 @@
+{
+  "evidence_scope": "Historical original upstream result, before public source sanitization.",
+  "schema": 1,
+  "date": "2026-10-09",
+  "source_suite": {
+    "result": "passed",
+    "counts": [
+      45,
+      6,
+      1,
+      17
+    ],
+    "total": 69
+  },
+  "source_acceptances": [
+    {
+      "name": "native-boundary",
+      "result": "passed",
+      "global_config_auth_unchanged": true
+    },
+    {
+      "name": "automatic-launch",
+      "result": "passed",
+      "global_config_auth_unchanged": true
+    },
+    {
+      "name": "contracted-crew-post-diagnosis",
+      "result": "passed",
+      "assertions_passed": 18,
+      "aggregate_transport": "completed",
+      "aggregate_task": "succeeded",
+      "global_config_auth_unchanged": true
+    }
+  ],
+  "independent_review": "Initial documentation findings resolved by focused independent follow-up.",
+  "prior_failed_attempt_preserved": true
+}
